@@ -1,4 +1,4 @@
-RANSOMTRAP: PROACTIVE DECEPTION-BASED RANSOMWARE DEFENS
+RANSOMTRAP: PROACTIVE DECEPTION-BASED RANSOMWARE DEFENSe
 
 > RansomTrap is a lightweight, real-time endpoint security framework designed to detect, intercept, and terminate algorithmic ransomware attacks before they can encrypt genuine user files.
 
